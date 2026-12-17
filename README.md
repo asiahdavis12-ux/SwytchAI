@@ -48,7 +48,7 @@ SwytchAI is an intelligent network configuration management tool that lets you m
 
 ### 🔑 Secure Authentication
 
-- SHA-256 password hashing (never stored in plain text)
+- Argon2
 
 - 3-attempt login lockout
 
@@ -76,4 +76,3 @@ SwytchAI is an intelligent network configuration management tool that lets you m
 
 - Network devices accessible via SSH (or use Cisco DevNet Sandbox for free)
 
-### Installation
